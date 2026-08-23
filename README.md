@@ -2,5 +2,5 @@
 
 pip install bless
 
-↓ windows only
+↓ windows only  
 pip install git+https://github.com/gwangyi/pysetupdi
